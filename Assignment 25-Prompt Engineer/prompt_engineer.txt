@@ -1,0 +1,37 @@
+Resume Prompt
+
+Weak Prompt
+Write my resume
+
+Strong Prompt
+Create a professional resume for a Computer Science student skilled in Python, AI, Cloud Computing, and Machine Learning with internship experience and project details.
+
+
+Business Idea Prompt
+
+Weak Prompt
+Give business idea
+
+Strong Prompt
+Suggest 5 innovative AI-based business ideas for students with low investment and explain target users and benefits.
+
+
+Study Plan Prompt
+
+Weak Prompt
+Make study plan
+
+Strong Prompt
+Create a 30-day study plan for learning Python and Machine Learning for beginners with daily topics and practice tasks.
+
+Comparison: Weak vs Strong Prompts
+Weak Prompt	Strong Prompt
+Short and unclear	Detailed and specific
+Gives limited output	Produces accurate output
+Missing context	Includes clear requirements
+Hard for AI to understand	Easy for AI to generate useful response
+
+
+Conclusion
+Strong prompts improve AI responses by giving clear instructions, context, and goals. Prompt engineering helps users get more accurate and useful results from AI systems.
+

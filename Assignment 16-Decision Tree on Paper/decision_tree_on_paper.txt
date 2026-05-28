@@ -1,0 +1,34 @@
+                 Weather
+                    |
+        --------------------------------
+        |                              |
+      Sunny                         Rainy
+        |                              |
+   Temperature?                  Stay Inside
+        |
+   -------------------
+   |                 |
+ Cool              Hot
+   |                 |
+Play Outside     Humidity?
+                     |
+              ----------------
+              |              |
+            High            Low
+              |              |
+         Stay Inside    Play Outside
+
+
+
+Explanation
+
+If the weather is rainy → Stay Inside
+If the weather is sunny and temperature is cool → Play Outside
+If the weather is sunny and hot:
+High humidity → Stay Inside
+Low humidity → Play Outside
+
+Conclusion
+
+A Decision Tree helps make decisions step by step using conditions.
+It is commonly used in Machine Learning for classification and prediction tasks.

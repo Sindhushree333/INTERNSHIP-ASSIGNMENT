@@ -1,0 +1,20 @@
+| Word Pair            | Semantic Similarity Explanation                                 |
+| -------------------- | --------------------------------------------------------------- |
+| Happy – Joyful       | Both words express positive emotions and happiness.             |
+| Car – Automobile     | Both refer to the same type of vehicle used for transportation. |
+| Teacher – Instructor | Both describe a person who teaches or educates others.          |
+| Big – Large          | Both words represent something of greater size or quantity.     |
+| Smart – Intelligent  | Both describe a person with good thinking or learning ability.  |
+
+Semantic similarity means how closely two words are related in meaning.
+In Natural Language Processing (NLP), computers compare word meanings to understand language better.
+
+Real-Life Applications
+Search engines
+Chatbots and virtual assistants
+Google Translate
+Recommendation systems
+Text analysis and sentiment analysis
+Conclusion
+
+Semantic similarity helps computers understand relationships between words and improve language-based AI systems.

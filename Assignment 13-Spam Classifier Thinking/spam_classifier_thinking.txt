@@ -1,0 +1,67 @@
+Spam Detection System Design
+
+A spam detection system is used to identify whether a message or email is spam or not spam (ham). Machine Learning can analyze message patterns and classify them automatically.
+
+1. Features Used for Spam Detection
+
+Features are the important factors used by the ML model to identify spam messages.
+
+Possible Features:
+Presence of suspicious words like:
+“Free”
+“Win”
+“Offer”
+“Congratulations”
+Number of links in the message
+Use of capital letters
+Excessive special characters (!, $, #, etc.)
+Sender email address
+Message length
+Repeated words
+Frequency of promotional content
+
+
+2. Data Needed
+
+The system requires a dataset containing both spam and non-spam messages.
+
+Required Data:
+Message	Label
+“You won a free iPhone”	Spam
+“Meeting at 5 PM”	Not Spam
+“Claim your reward now”	Spam
+“Assignment submission tomorrow”	Not Spam
+Dataset Should Include:
+Thousands of messages/emails
+Spam and non-spam labels
+Different writing styles
+Real-world examples
+
+
+3. Possible Mistakes in Spam Detection
+
+False Positive
+A normal message is wrongly classified as spam.
+
+Example:
+“Free workshop for students” may actually be useful but marked as spam.
+
+False Negative
+A spam message is wrongly classified as normal.
+
+Example:
+“Win money now!!!” may enter inbox instead of spam folder.
+
+
+4. Challenges in Spam Detection
+
+Spammers continuously change message styles.
+Some spam messages look genuine.
+Short messages are difficult to classify.
+Multiple languages and slang words can confuse the model.
+
+
+5. Conclusion
+
+Machine Learning helps automate spam detection by learning patterns from messages.
+A good spam classifier improves email security, reduces unwanted messages, and saves user time.

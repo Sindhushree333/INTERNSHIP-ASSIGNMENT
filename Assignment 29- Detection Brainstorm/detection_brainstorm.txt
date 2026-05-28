@@ -1,0 +1,34 @@
+5 Uses of Face/Object Detection
+
+Face unlock in smartphones
+Attendance systems in colleges
+Self-driving car obstacle detection
+Security surveillance systems
+Object detection in shopping stores
+Designed Solution: Smart Attendance System
+
+
+Problem
+
+Manual attendance takes time and may contain errors.
+
+Solution
+
+Use face detection to automatically identify students and mark attendance.
+
+
+Working
+
+Camera captures student faces
+AI compares faces with stored database
+Attendance is marked automatically
+Benefits
+Saves time
+Improves accuracy
+Reduces manual work
+
+
+Technologies Used
+Python
+OpenCV
+Face Detection Algorithms

@@ -1,0 +1,69 @@
+| No. | Messy Sentence              | Problem Identified             | Preprocessing Needed                          |
+| --- | --------------------------- | ------------------------------ | --------------------------------------------- |
+| 1   | Hiiiii brooooo 😄           | Repeated letters, emoji        | Remove repeated characters, remove emoji      |
+| 2   | I luvv pythonnn             | Slang, typo                    | Convert slang and correct spelling            |
+| 3   | Gud mrng everyone!!!        | Typo, extra punctuation        | Correct spelling and remove extra punctuation |
+| 4   | OMG this movie is lit 🔥    | Slang, emoji                   | Replace slang and remove emoji                |
+| 5   | Plzz send d notes ASAP      | Short forms, slang             | Expand words and normalize text               |
+| 6   | I canttt understnd this     | Repeated letters, typo         | Spell correction                              |
+| 7   | LOL 😂 thats funnyyy        | Slang, emoji, repeated letters | Remove emoji and normalize words              |
+| 8   | Meeeting at 5pm??           | Repeated letters, punctuation  | Normalize text                                |
+| 9   | Thnkuuuu sooo much ❤️       | Typo, emoji                    | Correct spelling and remove emoji             |
+| 10  | Wht r u doing rn            | Short forms                    | Expand abbreviations                          |
+| 11  | This food izz amaznggg      | Typo, repeated letters         | Spell correction                              |
+| 12  | Hpy bdayyyy 🎂              | Short form, emoji              | Normalize and remove emoji                    |
+| 13  | U r the besttt              | Short forms, repeated letters  | Expand and normalize                          |
+| 14  | Cant waitttt for vacationnn | Repeated letters               | Normalize text                                |
+| 15  | Hehehe 😂😂                 | Repeated expression, emoji     | Remove repeated patterns and emoji            |
+| 16  | gm frnds hv a gr8 day       | Slang, short forms             | Expand words                                  |
+| 17  | Python is cooool!!!         | Repeated letters               | Normalize text                                |
+| 18  | Whyyyy so serious???        | Repeated letters, punctuation  | Clean punctuation                             |
+| 19  | Tmrw exam prep not done 😢  | Short forms, emoji             | Expand words and remove emoji                 |
+| 20  | Awsmmm lecture todayy       | Slang, typo                    | Correct spelling                              |
+
+
+Common Preprocessing Techniques
+1. Lowercasing
+
+Convert all text to lowercase for consistency.
+
+Example:
+
+HELLO → hello
+
+2. Removing Emojis
+
+Delete emojis that are not useful for analysis.
+
+Example:
+
+Great 😄 → Great
+
+3. Removing Special Characters
+
+Remove unnecessary punctuation and symbols.
+
+Example:
+
+Hello!!! → Hello
+
+4. Spell Correction
+
+Correct typing mistakes and repeated letters.
+
+Example:
+
+goooood → good
+
+5. Expanding Slang & Short Forms
+
+Convert informal words into proper text.
+
+Example:
+
+u → you
+
+Conclusion
+
+Text preprocessing improves data quality and helps Machine Learning models understand text accurately.
+Cleaning messy text is an important step in Natural Language Processing (NLP).

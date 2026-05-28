@@ -1,0 +1,49 @@
+1. College Attendance Prediction
+
+Problem: Predict student attendance patterns.
+Input → Output: Student attendance records, timetable, holidays → Predicted attendance percentage.
+
+2. Student Performance Analysis
+
+Problem: Predict student exam performance.
+Input → Output: Internal marks, assignment scores, attendance → Final exam result prediction.
+
+3. Smart Library Recommendation
+
+Problem: Recommend books to students.
+Input → Output: Previous borrowed books, interests, department → Suggested books list.
+
+4. Disease Prediction System
+
+Problem: Predict possible diseases based on symptoms.
+Input → Output: Fever, cough, headache, medical history → Predicted disease.
+
+5. Hospital Appointment Prediction
+
+Problem: Predict patient waiting time.
+Input → Output: Number of patients, doctor availability → Estimated waiting time.
+
+6. Medicine Recommendation System
+
+Problem: Suggest medicines for common symptoms.
+Input → Output: Symptoms and health data → Recommended medicines or precautions.
+
+7. Shopping Product Recommendation
+
+Problem: Recommend products to users.
+Input → Output: Search history, purchase history → Personalized product suggestions.
+
+8. Price Prediction in Shopping
+
+Problem: Predict future product prices.
+Input → Output: Product demand, sales history, trends → Expected future price.
+
+9. Fraud Detection in Online Payments
+
+Problem: Detect suspicious transactions.
+Input → Output: Transaction amount, location, payment history → Fraud or safe transaction prediction.
+
+10. Customer Review Analysis
+
+Problem: Analyze customer feedback sentiment.
+Input → Output: Product reviews and ratings → Positive, negative, or neutral sentiment.

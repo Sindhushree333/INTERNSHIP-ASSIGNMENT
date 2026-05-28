@@ -1,0 +1,39 @@
+Netflix-like Recommendations Using KNN
+
+KNN (K-Nearest Neighbors) is a Machine Learning algorithm used to find similar users or items based on preferences and behavior.
+
+Netflix uses recommendation systems to suggest movies or shows by comparing users with similar interests.
+
+For example:
+
+If User A and User B both like action and thriller movies,
+And User B watched a new movie,
+Netflix may recommend that movie to User A.
+
+KNN works by finding the “nearest neighbors” (most similar users/items) using similarity calculations.
+
+Small Similarity Example
+User Movie Ratings
+User	Action Movie	Comedy Movie	Horror Movie
+Rahul	5	2	1
+Sneha	5	3	1
+Amit	1	5	4
+Observation
+Rahul and Sneha have very similar ratings.
+Amit has different interests.
+
+Using KNN:
+
+Rahul’s nearest neighbor is Sneha.
+Therefore, movies liked by Sneha can be recommended to Rahul.
+Real-Life Applications of KNN
+Netflix movie recommendations
+Amazon product suggestions
+Spotify music recommendations
+Friend suggestions on social media
+Online shopping personalization
+
+Conclusion
+
+KNN helps recommendation systems identify similar users or products.
+It improves user experience by providing personalized suggestions based on interests and behavior.
